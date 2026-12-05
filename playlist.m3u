@@ -1007,6 +1007,8 @@ https://nogoumtv.nrpstream.com/hls/stream.m3u8
 https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
 #EXTINF:-1 tvg-id="WatanTV.eg@SD" group-title="North Africa",Watan TV (1080p)
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
+#EXTINF:-1 tvg-id="AlfathSonnahTV.eg@SD" group-title="North Africa",Alfath Sonnah TV (1080p)
+https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
 #EXTINF:-1 tvg-id="AlMasarTV.ly@SD" group-title="North Africa",Al Masar TV (576p)
 https://starmenajo.com/hls/almasar/index.m3u8
 #EXTINF:-1 tvg-id="LibyaAlWataniya.ly@SD" group-title="North Africa",Libya Al Wataniya (360p)
@@ -1161,7 +1163,7 @@ https://waw2.artiyerelmedya.net/astv/bant1/playlist.m3u8
 https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.tr@SD" group-title="Turkey",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="CayTV.tr@SD" group-title="Turkey",Cay TV (720p)
+#EXTINF:-1 tvg-id="CayTV.tr@SD" group-title="Turkey",Cay TV (1080i) [Geo-blocked]
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="CekmekoyTV.tr@SD" group-title="Turkey",Cekmeköy TV (1080p)
 https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8
@@ -1539,6 +1541,8 @@ https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-id="ShowTurk.tr@SD" group-title="Turkey",Show Turk (1080p)
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
+#EXTINF:-1 tvg-id="APara.tr@SD" group-title="Turkey",A Para (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-id="AntenneKaernten.at@SD" group-title="Europe",Antenne Kaernten (720p)
 https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenneSteiermark.at@SD" group-title="Europe",Antenne Steiermark (720p)
@@ -1969,6 +1973,8 @@ https://old.rn-tv.com/k0/stream.m3u8
 http://109.104.223.124/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="TV1.bg@SD" group-title="Europe",TV 1 (720p) [Geo-blocked]
 https://tv1.cloudcdn.bg/temp/livestream.m3u8
+#EXTINF:-1 tvg-id="MaxOne.bg@SD" group-title="Europe",Max One
+http://92.247.25.42:11175/
 #EXTINF:-1 tvg-id="BravoKidsTV.hr@SD" group-title="Europe",Bravo! Kids TV
 https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
 #EXTINF:-1 tvg-id="CMCTV.hr@SD" group-title="Europe",CMC TV (1080p)
@@ -2502,8 +2508,6 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/can
 https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
 #EXTINF:-1 tvg-id="CanalJ.fr@SD" group-title="Europe",Canal J (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
-#EXTINF:-1 tvg-id="CanalPlusSport.fr@SD" group-title="Europe",Canal+ Sport (1080p) [Geo-blocked]
-http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
 #EXTINF:-1 tvg-id="CannesLerinsTV.fr@SD" group-title="Europe",Cannes Lérins TV (1080p)
 https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
 #EXTINF:-1 tvg-id="ChassePeche.fr@SD" group-title="Europe",Chasse & Peche (540p)
@@ -5914,6 +5918,10 @@ http://46.149.222.219:18002/eskatvhd
 http://46.149.222.219:18002/eskatvextrahd
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Poland" group-title="Europe",FILMBOX+ Hits (720p)
 https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8
+#EXTINF:-1 tvg-id="Polsat.pl@SD" group-title="Europe",Polsat (1080p)
+http://46.149.222.219:18002/polsathd
+#EXTINF:-1 tvg-id="TV4.pl@SD" group-title="Europe",TV4 (1080p)
+http://46.149.222.219:18002/tv4hd
 #EXTINF:-1 tvg-id="ADBTV.pt@SD" group-title="Europe",ADB TV (1080p)
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTV.pt@SD" group-title="Europe",ARTV Canal Parlamento (720p) [Not 24/7]
@@ -6595,6 +6603,15 @@ https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8
 https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro@SD" group-title="Europe",NHL AntenaPlay (576p) [Not 24/7]
 https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8
+#EXTINF:-1 tvg-id="CineMaraton.ro@SD" group-title="Europe",CineMaraton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
+https://dokagents.site/live/cinemaraton/mono.m3u8
+#EXTINF:-1 tvg-id="DigiAnimalWorld.ro@SD" group-title="Europe",Digi Animal World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
+https://dokagents.site/live/digianimalw/mono.m3u8
+#EXTINF:-1 tvg-id="DigiLife.ro@SD" group-title="Europe",Digi Life
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
+https://dokagents.site/live/digilife/mono.m3u8
 #EXTINF:-1 tvg-id="24.sk@SD" group-title="Europe",:24 (1080p)
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Sport.sk@SD" group-title="Europe",:Šport (1080p)
@@ -7353,6 +7370,8 @@ http://181.78.16.156:18000/play/a0db
 http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="Antena3Internacional.es@SD" group-title="Europe",Antena 3 Internacional (480p)
 http://200.115.96.61:9090/play/a0ie/index.m3u8
+#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es@SD" group-title="Europe",TVE Internacional America (576p)
+https://cdnbarinas.tvzamora.com/tve/index.m3u8
 #EXTINF:-1 tvg-id="AryenTV.se@SD" group-title="Europe",Aryen TV (1080p) [Not 24/7]
 https://aryen.tv/live/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ATGLive.se@SD" group-title="Europe",ATG Live (720p)
