@@ -825,8 +825,6 @@ http://stream.mcquack.net/47/index.m3u8
 https://stream.panet.com/edge/halaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="Hidabroot.il@SD" group-title="Middle East",Hidabroot (1080p)
 https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
-#EXTINF:-1 tvg-id="Hop.il@SD" group-title="Middle East",Hop! (1080p)
-http://stream.mcquack.net/44/index.m3u8
 #EXTINF:-1 tvg-id="HOTDrama.il@SD" group-title="Middle East",HOT Drama (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/381/index.m3u8
@@ -843,8 +841,6 @@ https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="i24NEWSFrench.il@SD" group-title="Middle East",i24NEWS French (1080p)
 https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:-1 tvg-id="i24NEWSFrench.il@SD" group-title="Middle East",I24 News French (720p)
-https://bcovlive-a.akamaihd.net/41814196d97e433fb401c5e632d985e9/eu-central-1/5377161796001/playlist.m3u8
 #EXTINF:-1 tvg-id="i24NEWSHebrew.il@SD" group-title="Middle East",I24 News Hebrew (1080p)
 https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="Junior.il@SD" group-title="Middle East",Junior (720p)
@@ -855,14 +851,9 @@ https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="KanEducational.il@SD" group-title="Middle East",Kan Educational (720p)
 http://stream.mcquack.net/378/index.m3u8
-#EXTINF:-1 tvg-id="Keshet12.il@SD" group-title="Middle East",Keshet 12 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/294/index.m3u8
 #EXTINF:-1 tvg-id="KnessetChannel.il@SD" group-title="Middle East",Knesset Channel (576p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/48/index.m3u8
-#EXTINF:-1 tvg-id="KnessetChannel.il@SD" group-title="Middle East",Knesset Channel (480p) [Not 24/7]
-https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="Makan33.il@SD" group-title="Middle East",Makan 33 (1080p)
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="" group-title="Middle East",Musayof (Israel) (240p) [Not 24/7]
@@ -1136,8 +1127,6 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-id="ATVAlanya.tr@SD" group-title="Turkey",ATV Alanya (720p) [Not 24/7]
 http://stream2.taksimbilisim.com:1935/alanyatv/alanyatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ATVAvrupa.tr@SD" group-title="Turkey",ATV Avrupa (576p)
-https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8
 #EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" group-title="Turkey",beIN Sports 1 Turk (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
 #EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" group-title="Turkey",beIN Sports 1 Turk
@@ -1398,8 +1387,6 @@ https://powerturk.blutv.com/blutv_powerturk/powerturk_sd.smil/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 #EXTINF:-1 tvg-id="QafTV.tr@SD" group-title="Turkey",Qaf TV (1080p)
 https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8
-#EXTINF:-1 tvg-id="SSport2.tr@SD" group-title="Turkey",S Sport 2
-https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 #EXTINF:-1 tvg-id="Sat7Turk.cy@SD" group-title="Turkey",Sat7 Türk (1080p)
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
 #EXTINF:-1 tvg-id="Sat7Turk.cy@SD" group-title="Turkey",Sat7 Türk (1080p)
@@ -1549,6 +1536,14 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
 #EXTINF:-1 tvg-id="APara.tr@SD" group-title="Turkey",A Para (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
+#EXTINF:-1 tvg-id="ATVAvrupa.tr@SD" group-title="Turkey",ATV Avrupa (576p)
+https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8
+#EXTINF:-1 tvg-id="TivibuSpor.tr@SD" group-title="Turkey",Tivibu Spor (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
+#EXTINF:-1 tvg-id="DMAX.tr@SD" group-title="Turkey",DMAX (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+#EXTINF:-1 tvg-id="ANews.tr@SD" group-title="Turkey",A News (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 #EXTINF:-1 tvg-id="AntenneKaernten.at@SD" group-title="Europe",Antenne Kaernten (720p)
 https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenneSteiermark.at@SD" group-title="Europe",Antenne Steiermark (720p)
@@ -1767,6 +1762,8 @@ https://live-radio-cf-vrt.akamaized.net/groupb/live/0f394a26-c87d-475e-8590-e9c6
 https://wtvlive.b-cdn.net/playlist.m3u8
 #EXTINF:-1 tvg-id="BAMTV.be@SD" group-title="Europe",BAM-TV (1080p)
 https://bamlive.tv/hls/bamtv.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.be@SD" group-title="Europe",Disney Channel
+http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
 #EXTINF:-1 tvg-id="78TV.bg@SD" group-title="Europe",7/8 TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0cn
@@ -1981,6 +1978,8 @@ http://109.104.223.124/hls/stream1.m3u8
 https://tv1.cloudcdn.bg/temp/livestream.m3u8
 #EXTINF:-1 tvg-id="MaxOne.bg@SD" group-title="Europe",Max One
 http://92.247.25.42:11175/
+#EXTINF:-1 tvg-id="BNT1.bg@SD" group-title="Europe",BNT 1 (720p) [Not 24/7]
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzYiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5OF8yM18yMTNfMTYzXzg4ODgiLCJ0cyI6MTc5NjYwMDk5Mjk4OH0
 #EXTINF:-1 tvg-id="BravoKidsTV.hr@SD" group-title="Europe",Bravo! Kids TV
 https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
 #EXTINF:-1 tvg-id="CMCTV.hr@SD" group-title="Europe",CMC TV (1080p)
@@ -2321,6 +2320,32 @@ https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.is
 https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd
 #EXTINF:-1 tvg-id="TVMarineret.dk@SD" group-title="Europe",TVMarineret (1080p)
 http://sdream.info:8080/hls/livestream/index.m3u8
+#EXTINF:-1 tvg-id="TV2.dk@SD" group-title="Europe",TV 2
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2646088747
+#EXTINF:-1 tvg-id="DiscoveryChannel.dk@SD" group-title="Europe",Discovery Channel
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
+#EXTINF:-1 tvg-id="TV2News.dk@SD" group-title="Europe",TV 2 News
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566
+#EXTINF:-1 tvg-id="TV2Sport.dk@SD" group-title="Europe",TV 2 Sport
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942
+#EXTINF:-1 tvg-id="Kanal5.dk@SD" group-title="Europe",Kanal 5
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852
+#EXTINF:-1 tvg-id="6eren.dk@SD" group-title="Europe",6'eren
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057
+#EXTINF:-1 tvg-id="NationalGeographic.dk@SD" group-title="Europe",National Geographic
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150
+#EXTINF:-1 tvg-id="DRRamasjang.dk@SD" group-title="Europe",DR Ramasjang
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1249122834
+#EXTINF:-1 tvg-id="DR1.dk@SD" group-title="Europe",DR1
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3097586562
+#EXTINF:-1 tvg-id="Canal9.dk@SD" group-title="Europe",Canal 9
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497
+#EXTINF:-1 tvg-id="Kanal4.dk@SD" group-title="Europe",Kanal 4
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686
+#EXTINF:-1 tvg-id="TV3.dk@SD" group-title="Europe",TV3
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4096804646
+#EXTINF:-1 tvg-id="TV3Plus.dk@SD" group-title="Europe",TV3+
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3897746736
 #EXTINF:-1 tvg-id="BestofDanceTV.ee@SD" group-title="Europe",Best of Dance TV (1080p)
 https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee@SD" group-title="Europe",CTV Dla Ciebie TV
@@ -3016,6 +3041,8 @@ https://live.azenagroup.com/zenith/index.m3u8
 https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de
 #EXTINF:-1 tvg-id="AirConnectTV.fr@SD" group-title="Europe",Air Connect TV (576p)
 https://tv.airconnectradio.com/live.m3u8
+#EXTINF:-1 tvg-id="13emeRue.fr@SD" group-title="Europe",13eme Rue (1080p)
+http://92.5.166.217:3000/direct/1295685361
 #EXTINF:-1 tvg-id="123tv.de@SD" group-title="Europe",1-2-3 TV (270p)
 https://123tv-mx1.flex-cdn.net/index.m3u8
 #EXTINF:-1 tvg-id="3sat.de@SD" group-title="Europe",3sat
@@ -3258,8 +3285,6 @@ http://94.130.48.67:8042/stream/111/index.m3u8
 http://90.183.52.46:4000/play/a046/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.de@SD" group-title="Europe",Nickelodeon
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
-#EXTINF:-1 tvg-id="Nickelodeon.de@SD" group-title="Europe",Nickelodeon Deutschland [Geo-blocked]
-https://unilivemtveu-lh.akamaihd.net/i/nickde_1@448749/master.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.de@SD" group-title="Europe",Nicktoons
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/112/index.m3u8
@@ -4158,6 +4183,8 @@ http://88.212.7.14/live/zenebutik/index.m3u8
 https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="HirTV.hu@SD" group-title="Europe",Hir TV
 https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
+#EXTINF:-1 tvg-id="FilmMania.hu@Poland" group-title="Europe",Film Mania Poland
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
 #EXTINF:-1 tvg-id="Cula4.ie@SD" group-title="Europe",Cula4 (576p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://www.cula4.com
 #EXTVLCOPT:http-user-agent=Win64
@@ -5927,6 +5954,8 @@ http://46.149.222.219:18002/polsathd
 http://46.149.222.219:18002/tv4hd
 #EXTINF:-1 tvg-id="PanerexTV.pl@HD" group-title="Europe",PanerexTV (720p)
 https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8
+#EXTINF:-1 tvg-id="BelsatTV.pl@SD" group-title="Europe",Belsat TV (576i)
+https://iptv.prosto.tv/ch171/index.m3u8
 #EXTINF:-1 tvg-id="ADBTV.pt@SD" group-title="Europe",ADB TV (1080p)
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTV.pt@SD" group-title="Europe",ARTV Canal Parlamento (720p) [Not 24/7]
@@ -6885,6 +6914,8 @@ https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
 https://live.atlanticotelevision.com/hls/hi/index.m3u8
 #EXTINF:-1 tvg-id="Canal4Tenerife.es@Main" group-title="Europe",Canal 4 Tenerife
 https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8
+#EXTINF:-1 tvg-id="Beteve.es@SD" group-title="Europe",Beteve (1080p)
+https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 #EXTINF:-1 tvg-id="AXNCEE.es@Hungary" group-title="Europe",AXN CEE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/axn_hun/index.m3u8
@@ -6968,6 +6999,8 @@ https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSurNoticias.es@SD" group-title="Europe",Canal Sur Noticias
 https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalTaronjaAnoia.es@SD" group-title="Europe",Canal Taronja Anoia (1080p)
+https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalTaronjaComarquesCentrals.es@SD" group-title="Europe",Canal Taronja Comarques Centrals (1080p) [Not 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://ingest1-video.streaming-pro.com/canaltaronja/central/playlist.m3u8
@@ -7015,6 +7048,8 @@ https://congresodirecto.akamaized.net/hls/live/2038278/canal5/master.m3u8
 https://streamserver3.seneca.tv/cval_live/cdn_enc_3/master.m3u8
 #EXTINF:-1 tvg-id="CostaNoroesteTV.es@SD" group-title="Europe",Costa Noroeste TV (1080p) [Not 24/7]
 https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
+#EXTINF:-1 tvg-id="DejatedeHistoriasTV.es@SD" group-title="Europe",Dejate de Historias TV
+https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
 #EXTINF:-1 tvg-id="DiezTVLasVillas.es@SD" group-title="Europe",Diez TV Las Villas (1080p)
 https://streaming.cloud.innovasur.es/mmj2/index.m3u8
 #EXTINF:-1 tvg-id="DiezTVUbeda.es@SD" group-title="Europe",Diez TV Úbeda (1080p)
@@ -7192,6 +7227,8 @@ https://canadaremar2.todostreaming.es/live/peque-pequetv.m3u8
 http://51.254.47.72:1935/piera/smil:piera.smil/master.m3u8
 #EXTINF:-1 tvg-id="PlatziTV.es@SD" group-title="Europe",Platzi TV (1080p)
 https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
+#EXTINF:-1 tvg-id="PopularTVCantabria.es@SD" group-title="Europe",Popular TV Cantabria
+https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8
 #EXTINF:-1 tvg-id="POPWorldTV.es@SD" group-title="Europe",POP World TV (720p)
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 #EXTINF:-1 tvg-id="PopularTVMurcia.es@SD" group-title="Europe",Popular TV Murcia (1080p) [Not 24/7]
@@ -7303,6 +7340,10 @@ https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
 https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TuyaLaJandaTelevision.es@SD" group-title="Europe",Tuya La Janda Television (720p)
 https://nimble.tuyapro.es/app/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVAlmassora.es@SD" group-title="Europe",TV Almassora (1080p)
+https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
+#EXTINF:-1 tvg-id="TVHellin.es@SD" group-title="Europe",TV Hellin (1080p)
+https://5940924978228.streamlock.net/directohellin/directohellin/playlist.m3u8
 #EXTINF:-1 tvg-id="TitoTV.es@HD" group-title="Europe",Tito TV (720p)
 https://cloud.tvomix.com/TITOTV/index.m3u8
 #EXTINF:-1 tvg-id="Trece.es@SD" group-title="Europe",Trece TV (576p)
@@ -7400,6 +7441,8 @@ https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 #EXTINF:-1 tvg-id="Squirrel2.es@SD" group-title="Europe",Squirrel 2 (576p)
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
+#EXTINF:-1 tvg-id="Tac12.es@SD" group-title="Europe",Tac12 (1080p)
+https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="BomCine.es@SD" group-title="Europe",Bom Cine (576p)
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="Antena3Internacional.es@SD" group-title="Europe",Antena 3 Internacional (576i)
@@ -7434,3 +7477,9 @@ https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLan
 https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1 tvg-id="SVTBarnSVT24.se@HD" group-title="Europe",SVT Barn/SVT24 (1080p) [Geo-blocked]
 https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls
+#EXTINF:-1 tvg-id="VSportGolf.se@SD" group-title="Europe",V Sport Golf
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295
+#EXTINF:-1 tvg-id="InvestigationDiscovery.se@SD" group-title="Europe",Investigation Discovery
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985
+#EXTINF:-1 tvg-id="VSeries.se@SD" group-title="Europe",V Series
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771
