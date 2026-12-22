@@ -152,6 +152,8 @@ http://185.9.2.18/chid_375/index.m3u8
 http://185.9.2.18/chid_378/index.m3u8
 #EXTINF:-1 tvg-id="MBCAction.ae@SD" group-title="Middle East",MBC Action (1080p)
 http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
+#EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD" group-title="Middle East",Star World Middle East (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_world_hd/index.m3u8
 #EXTINF:-1 tvg-id="316Channel.sa@SD" group-title="Middle East",3.16 Channel (1080p)
 https://316hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AbdulmajeedAbdullah.sa@SD" group-title="Middle East",Abdulmajeed Abdullah (1080p)
@@ -359,10 +361,10 @@ https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 #EXTINF:-1 tvg-id="BahrainTV.bh@SD" group-title="Middle East",Bahrain TV (720p) [Not 24/7]
 https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
-#EXTINF:-1 tvg-id="BahrainTV.bh@SD" group-title="Middle East",Bahrain TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
 #EXTINF:-1 tvg-id="BahrainInternational.bh@SD" group-title="Middle East",Bahrain International (1080p)
-http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
+#EXTINF:-1 tvg-id="BahrainTV.bh@SD" group-title="Middle East",Bahrain TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Middle East",Ch4Teen (1080i)
 #EXTVLCOPT:http-referrer=http://ch14.tv
 https://ch14.tv/live/ch4teen1/playlist.m3u8
@@ -832,10 +834,10 @@ http://45.63.116.205/hls/stream1.m3u8
 http://45.63.116.205/hls3/stream1.m3u8
 #EXTINF:-1 tvg-id="RoyaTV.jo@SD" group-title="Middle East",Roya TV (1080p)
 https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AmmanTV.jo@SD" group-title="Middle East",Amman TV (720p)
-http://edge01.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
-#EXTINF:-1 tvg-id="AlMamlakaTV.jo@SD" group-title="Middle East",Al Mamlaka TV (720p)
-http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
+#EXTINF:-1 tvg-id="AlMamlakaTV.jo@SD" group-title="Middle East",Al Mamlaka TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
+#EXTINF:-1 tvg-id="AmmanTV.jo@SD" group-title="Middle East",Amman TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
 #EXTINF:-1 tvg-id="AghaniAghaniTV.lb@SD" group-title="Middle East",Aghani Aghani TV (1080p)
 https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
 #EXTINF:-1 tvg-id="AlIttihadTV.lb@SD" group-title="Middle East",Al Ittihad (552p) [Not 24/7]
@@ -1284,28 +1286,28 @@ https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AlfathSonnahTV.eg@SD" group-title="North Africa",Alfath Sonnah TV (1080p)
 https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
-#EXTINF:-1 tvg-id="DMC.eg@SD" group-title="North Africa",DMC (720p)
-http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
-#EXTINF:-1 tvg-id="DMCDrama.eg@SD" group-title="North Africa",DMC Drama (720p)
-http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
-#EXTINF:-1 tvg-id="CBC.eg@SD" group-title="North Africa",CBC (1080p)
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
-#EXTINF:-1 tvg-id="CBCDrama.eg@SD" group-title="North Africa",CBC Drama (720p)
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
-#EXTINF:-1 tvg-id="CBCSofra.eg@SD" group-title="North Africa",CBC Sofra (720p)
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 #EXTINF:-1 tvg-id="AlQaheraNews.eg@SD" group-title="North Africa",Al Qahera News (1080p)
-http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
-#EXTINF:-1 tvg-id="ExtraNews.eg@SD" group-title="North Africa",Extra News (1080p)
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
+#EXTINF:-1 tvg-id="CBC.eg@SD" group-title="North Africa",CBC (1080p)
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+#EXTINF:-1 tvg-id="CBCDrama.eg@SD" group-title="North Africa",CBC Drama (1080p)
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+#EXTINF:-1 tvg-id="CBCSofra.eg@SD" group-title="North Africa",CBC Sofra (1080p)
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
+#EXTINF:-1 tvg-id="DMC.eg@SD" group-title="North Africa",DMC (1080p)
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+#EXTINF:-1 tvg-id="DMCDrama.eg@SD" group-title="North Africa",DMC Drama (1080p)
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 #EXTINF:-1 tvg-id="ExtraLive.eg@SD" group-title="North Africa",Extra Live (1080p)
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
-#EXTINF:-1 tvg-id="HyaTV.eg@SD" group-title="North Africa",Hya TV (576p)
-http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
-#EXTINF:-1 tvg-id="MixBelAraby.eg@SD" group-title="North Africa",Mix Bel Araby (720p)
-http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
-#EXTINF:-1 tvg-id="MixOne.eg@SD" group-title="North Africa",Mix One (576p)
-http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
+#EXTINF:-1 tvg-id="ExtraNews.eg@SD" group-title="North Africa",Extra News (1080p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+#EXTINF:-1 tvg-id="HyaTV.eg@SD" group-title="North Africa",Hya TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
+#EXTINF:-1 tvg-id="MixBelAraby.eg@SD" group-title="North Africa",Mix Bel Araby (1080p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
+#EXTINF:-1 tvg-id="MixOne.eg@SD" group-title="North Africa",Mix One (1080p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 #EXTINF:-1 tvg-id="AlMasarTV.ly@SD" group-title="North Africa",Al Masar TV (576p)
 https://starmenajo.com/hls/almasar/index.m3u8
 #EXTINF:-1 tvg-id="LibyaAlWataniya.ly@SD" group-title="North Africa",Libya Al Wataniya (360p)
@@ -1363,28 +1365,26 @@ http://185.9.2.18/chid_347/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="EchoroukTV.dz@SD" group-title="North Africa",Echorouk TV (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
-#EXTINF:-1 tvg-id="EnnaharTV.dz@SD" group-title="North Africa",Ennahar TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
-#EXTINF:-1 tvg-id="ElBiladTV.dz@SD" group-title="North Africa",El Bilad TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
-#EXTINF:-1 tvg-id="EchoroukNews.dz@SD" group-title="North Africa",Echorouk News (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
-#EXTINF:-1 tvg-id="BahiaTV.dz@SD" group-title="North Africa",Bahia TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
-#EXTINF:-1 tvg-id="OneTV.dz@SD" group-title="North Africa",One TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
-#EXTINF:-1 tvg-id="4KidsTV.dz@SD" group-title="North Africa",4Kids TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
-#EXTINF:-1 tvg-id="TV2.dz@SD" group-title="North Africa",TV2 (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
-#EXTINF:-1 tvg-id="ElHayatTV.dz@SD" group-title="North Africa",El Hayat TV (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
-#EXTINF:-1 tvg-id="TV3.dz@SD" group-title="North Africa",TV3 (1080p)
-http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 #EXTINF:-1 tvg-id="ElHeddafTV.dz@SD" group-title="North Africa",El-Heddaf TV (1080p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8
 #EXTINF:-1 tvg-id="TV1.dz@SD" group-title="North Africa",TV1 (1080p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
+#EXTINF:-1 tvg-id="4KidsTV.dz@SD" group-title="North Africa",4Kids TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+#EXTINF:-1 tvg-id="EchoroukNews.dz@SD" group-title="North Africa",Echorouk News (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
+#EXTINF:-1 tvg-id="ElBiladTV.dz@SD" group-title="North Africa",El Bilad TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+#EXTINF:-1 tvg-id="ElHayatTV.dz@SD" group-title="North Africa",El Hayat TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
+#EXTINF:-1 tvg-id="EnnaharTV.dz@SD" group-title="North Africa",Ennahar TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+#EXTINF:-1 tvg-id="OneTV.dz@SD" group-title="North Africa",One TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
+#EXTINF:-1 tvg-id="TV2.dz@SD" group-title="North Africa",TV2 (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
+#EXTINF:-1 tvg-id="TV3.dz@SD" group-title="North Africa",TV3 (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 #EXTINF:-1 tvg-id="2M.ma@SD" group-title="North Africa",2M (576p)
 http://185.9.2.18/chid_218/index.m3u8
 #EXTINF:-1 tvg-id="2MMonde.ma@SD" group-title="North Africa",2M Monde (360p)
@@ -2232,16 +2232,16 @@ http://109.104.223.124/hls/stream1.m3u8
 https://tv1.cloudcdn.bg/temp/livestream.m3u8
 #EXTINF:-1 tvg-id="MaxOne.bg@SD" group-title="Europe",Max One
 http://92.247.25.42:11175/
-#EXTINF:-1 tvg-id="BNT1.bg@SD" group-title="Europe",BNT 1 (576p)
-http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8
-#EXTINF:-1 tvg-id="BNT2.bg@SD" group-title="Europe",BNT 2 (720p)
-http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8
-#EXTINF:-1 tvg-id="BNT3.bg@SD" group-title="Europe",BNT 3
-http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_3/index.m3u8
-#EXTINF:-1 tvg-id="BNT4.bg@SD" group-title="Europe",BNT 4 (576p)
-http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_4/index.m3u8
 #EXTINF:-1 tvg-id="NickJr.bg@SD" group-title="Europe",Nick Jr. (1080p)
 http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8
+#EXTINF:-1 tvg-id="BNT1.bg@SD" group-title="Europe",BNT 1 (1080p)
+http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8
+#EXTINF:-1 tvg-id="BNT2.bg@SD" group-title="Europe",BNT 2 (1080p)
+http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8
+#EXTINF:-1 tvg-id="BNT3.bg@SD" group-title="Europe",BNT 3 (1080p)
+http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_3/index.m3u8
+#EXTINF:-1 tvg-id="BNT4.bg@SD" group-title="Europe",BNT 4 (1080p)
+http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_4/index.m3u8
 #EXTINF:-1 tvg-id="BravoKidsTV.hr@SD" group-title="Europe",Bravo! Kids TV
 https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
 #EXTINF:-1 tvg-id="CMCTV.hr@SD" group-title="Europe",CMC TV (1080p)
@@ -2711,10 +2711,10 @@ https://yletv.akamaized.net/hls/live/622367/yletvteemafemfin/playlist.m3u8
 https://ylestudiolive.akamaized.net/hls/live/2007826/ylestudiolive-YleX/master.m3u8
 #EXTINF:-1 tvg-id="YleTV1.fi@SD" group-title="Europe",Yle TV1 (720p)
 http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8
-#EXTINF:-1 tvg-id="YleTV2.fi@SD" group-title="Europe",Yle TV2 (720p)
-http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8
 #EXTINF:-1 tvg-id="YleTeemaFem.fi@SD" group-title="Europe",Yle Teema & Fem (1080p)
-http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
+#EXTINF:-1 tvg-id="YleTV2.fi@SD" group-title="Europe",Yle TV2 (1080p)
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8
 #EXTINF:-1 tvg-id="6ter.fr@SD" group-title="Europe",6ter (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AB1.fr@SD" group-title="Europe",AB1 (720p)
@@ -3248,72 +3248,68 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlsaceInternational.fr@HD" group-title="Europe",TV Alsace International (1080p)
 https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
-#EXTINF:-1 tvg-id="MCMTop.fr@SD" group-title="Europe",MCM Top (576p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 #EXTINF:-1 tvg-id="M6International.fr@SD" group-title="Europe",M6 International
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr@SD" group-title="Europe",Euronews Spanish (1080p)
 https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="TCMCinema.fr@SD" group-title="Europe",TCM Cinema (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
-#EXTINF:-1 tvg-id="RFMTV.fr@SD" group-title="Europe",RFM TV (504p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
 #EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr@HD" group-title="Europe",AnimationVideoPhoto WebTV (720p)
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
 #EXTINF:-1 tvg-id="France24.fr@English" group-title="Europe",France 24 English (1080p)
 https://france24.lls.pbs.org/index.m3u8
-#EXTINF:-1 tvg-id="BerbereTV.fr@SD" group-title="Europe",Berbere TV (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlus.fr@SD" group-title="Europe",Canal+ (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" group-title="Europe",Canal+ Box Office (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusDocs.fr@SD" group-title="Europe",Canal+ Docs (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" group-title="Europe",Canal+ Foot
-http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
-#EXTINF:-1 tvg-id="CinePlusEmotion.fr@SD" group-title="Europe",Cine+ Emotion (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
-#EXTINF:-1 tvg-id="CinePlusFrisson.fr@SD" group-title="Europe",Cine+ Frisson (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" group-title="Europe",Discovery Channel
-http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
-#EXTINF:-1 tvg-id="W9.fr@SD" group-title="Europe",W9 (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
-#EXTINF:-1 tvg-id="NovelasTV.fr@SD" group-title="Europe",Novelas TV (504p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
-#EXTINF:-1 tvg-id="TiJi.fr@SD" group-title="Europe",TiJi
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
-#EXTINF:-1 tvg-id="PiwiPlus.fr@SD" group-title="Europe",Piwi+ (720p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlus.fr@SD" group-title="Europe",Planete+ (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusAventure.fr@SD" group-title="Europe",Planete+ Aventure (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusCrime.fr@SD" group-title="Europe",Planete+ Crime (504p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
-#EXTINF:-1 tvg-id="RMCSport1.fr@SD" group-title="Europe",RMC Sport 1 (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
-#EXTINF:-1 tvg-id="TeletoonPlus.fr@SD" group-title="Europe",Teletoon+
-http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
-#EXTINF:-1 tvg-id="M6Music.fr@SD" group-title="Europe",M6 Music (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
-#EXTINF:-1 tvg-id="arte.fr@SD" group-title="Europe",arte (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
-#EXTINF:-1 tvg-id="TV5Monde.fr@SD" group-title="Europe",TV5 Monde (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
-#EXTINF:-1 tvg-id="TMC.fr@SD" group-title="Europe",TMC (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
-#EXTINF:-1 tvg-id="CStar.fr@SD" group-title="Europe",C Star (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
-#EXTINF:-1 tvg-id="RMCStory.fr@SD" group-title="Europe",RMC Story (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_story/index.m3u8
-#EXTINF:-1 tvg-id="M6.fr@SD" group-title="Europe",M6 SD (1080p)
-http://edge01.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
 #EXTINF:-1 tvg-id="Mezzo.fr@SD" group-title="Europe",Mezzo (1080p)
 http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.fr@SD" group-title="Europe",Warner TV
 http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+#EXTINF:-1 tvg-id="arte.fr@SD" group-title="Europe",arte (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
+#EXTINF:-1 tvg-id="BerbereTV.fr@SD" group-title="Europe",Berbere TV (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
+#EXTINF:-1 tvg-id="CStar.fr@SD" group-title="Europe",C Star (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlus.fr@SD" group-title="Europe",Canal+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr@French" group-title="Europe",Canal+ Box Office (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr@SD" group-title="Europe",Canal+ Docs (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" group-title="Europe",Canal+ Foot (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr@SD" group-title="Europe",Cine+ Emotion (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr@SD" group-title="Europe",Cine+ Frisson (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.fr@SD" group-title="Europe",Discovery Channel (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+#EXTINF:-1 tvg-id="M6.fr@SD" group-title="Europe",M6 SD (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
+#EXTINF:-1 tvg-id="MCMTop.fr@SD" group-title="Europe",MCM Top (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+#EXTINF:-1 tvg-id="NovelasTV.fr@SD" group-title="Europe",Novelas TV (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
+#EXTINF:-1 tvg-id="PiwiPlus.fr@SD" group-title="Europe",Piwi+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlus.fr@SD" group-title="Europe",Planete+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusAventure.fr@SD" group-title="Europe",Planete+ Aventure (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusCrime.fr@SD" group-title="Europe",Planete+ Crime (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
+#EXTINF:-1 tvg-id="RFMTV.fr@SD" group-title="Europe",RFM TV (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+#EXTINF:-1 tvg-id="RMCSport1.fr@SD" group-title="Europe",RMC Sport 1 (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 tvg-id="TCMCinema.fr@SD" group-title="Europe",TCM Cinema (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 tvg-id="TeletoonPlus.fr@SD" group-title="Europe",Teletoon+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+#EXTINF:-1 tvg-id="TiJi.fr@SD" group-title="Europe",TiJi (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
+#EXTINF:-1 tvg-id="TMC.fr@SD" group-title="Europe",TMC (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
+#EXTINF:-1 tvg-id="TV5Monde.fr@SD" group-title="Europe",TV5 Monde (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
+#EXTINF:-1 tvg-id="W9.fr@SD" group-title="Europe",W9 (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
 #EXTINF:-1 tvg-id="123tv.de@SD" group-title="Europe",1-2-3 TV (270p)
 https://123tv-mx1.flex-cdn.net/index.m3u8
 #EXTINF:-1 tvg-id="3sat.de@SD" group-title="Europe",3sat
@@ -4455,7 +4451,7 @@ http://213.163.13.122:1559/udp/239.1.10.54:2000
 #EXTINF:-1 tvg-id="MusicPlusTV.hu@SD" group-title="Europe",MusicPlus TV
 http://88.212.7.14/live/music_plus/index.m3u8
 #EXTINF:-1 tvg-id="DunaWorld.hu@HD" group-title="Europe",Duna World HD (1080p)
-http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
+http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
 #EXTINF:-1 tvg-id="Cula4.ie@SD" group-title="Europe",Cula4 (576p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://www.cula4.com
 #EXTVLCOPT:http-user-agent=Win64
@@ -5996,10 +5992,6 @@ http://cdn-s-lb2.pluscdn.pl/lv/1544303/939/dash/7f74b079/live.mpd
 http://57.128.210.196:8080/195/index.m3u8
 #EXTINF:-1 tvg-id="PolsatSport3.pl@SD" group-title="Europe",Polsat Sport 3 (1080p)
 http://57.128.210.196:8080/192/index.m3u8
-#EXTINF:-1 tvg-id="PolsatSportPremium1.pl@SD" group-title="Europe",Polsat Sport Premium 1
-http://46.149.222.219:18002/polsatsportpremium1
-#EXTINF:-1 tvg-id="PolsatSportPremium2.pl@SD" group-title="Europe",Polsat Sport Premium 2
-http://46.149.222.219:18002/polsatsportpremium2
 #EXTINF:-1 tvg-id="PolsatViasatHistory.pl@SD" group-title="Europe",Polsat Viasat History (1080p)
 http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
 #EXTINF:-1 tvg-id="PolsatX.pl@SD" group-title="Europe",Polsat X
@@ -6068,8 +6060,6 @@ http://91.226.96.110:5555/tvn/index.m3u8
 https://bingbang.kotmiuaczek.workers.dev/?id=3342
 #EXTINF:-1 tvg-id="TVP1.pl@SD" group-title="Europe",TVP1 (1080p)
 http://91.226.96.110:5555/tvp1/index.m3u8
-#EXTINF:-1 tvg-id="TVP2.pl@SD" group-title="Europe",TVP2
-http://46.149.222.219:18002/tvp2hd
 #EXTINF:-1 tvg-id="TVPPolonia.pl@SD" group-title="Europe",TVP Polonia (576p)
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPRozrywka.pl@SD" group-title="Europe",TVP Rozrywka (576p)
@@ -6088,12 +6078,6 @@ https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8
 https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8
 #EXTINF:-1 tvg-id="wedotvAuta.pl@FAST" group-title="Europe",wedotv Auta (480p)
 https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedotvauta-rakutende/cb553d1e726c678e9cd43d67d3ef42a0df2416fc087a8d6933fb4b926bc10f41f4e2a581b212bb785d9914ce1c553f080132c0099c3a0bc6da73b6512d6c6021c9c3ed64d89d1b17b2c8797368e62c4119e10f11d93b53309dbb1858dd68ec2b005ebb0d6f577fdcec0fac6b5ac58402967a7c82fc8e68312f5e56cd543fa29a7c9b1f0f5d65e94693d1605aa34f1abbd31c9df63d81b2a13ebedf52bbc33eabe7b5c98c50d7acad5b3ef4ac466f6f236f8a816ed1b835750fce1b5bcd2552213354fcac85f74f76ee2d250ca9b29fe635ad50a6fd540358406cb1d865a44989e5902bf9691a80e7d6fa575336b4c1145626b2f6a19dc1d352d742d6adf3d47f7098b94136178925f92c2f2a9ff4cf54d5954ed69b2c87bd651863808353c1cce6daa1e0c40abb20c9ccfbd76c16172d5442a054b09f6bd4319229fc975d712e202ecabb5bc094d65734102dd7d6249b797c8cd5808dd01935b0163c5fe665cb52062ced3a686eea24fdda11638b2f06807751d65737894ef9f81cfda8d5e00c58e48e91a29ebd7f4ba5b486210eed8f29b009af85251fe39768f8/106/426x240_611520/index.m3u8
-#EXTINF:-1 tvg-id="EskaRockTV.pl@SD" group-title="Europe",Eska Rock TV (1080p)
-http://46.149.222.219:18002/eskarocktv
-#EXTINF:-1 tvg-id="MTV.pl@SD" group-title="Europe",MTV
-http://46.149.222.219:18002/mtvpolskahd
-#EXTINF:-1 tvg-id="DiscoveryChannel.pl@SD" group-title="Europe",Discovery Channel
-http://46.149.222.219:18002/discoverychannel
 #EXTINF:-1 tvg-id="TVN24.pl@SD" group-title="Europe",TVN24 (720p)
 http://91.226.96.110:5555/tvn24/index.m3u8
 #EXTINF:-1 tvg-id="TVN7.pl@SD" group-title="Europe",TVN 7 (720p)
@@ -6108,14 +6092,6 @@ http://91.226.96.110:5555/tvnfabula/index.m3u8
 http://91.226.96.110:5555/TTV/index.m3u8
 #EXTINF:-1 tvg-id="PolsatRodzina.pl@SD" group-title="Europe",Polsat Rodzina (1080p)
 http://92.5.166.217:3000/direct/4044346484
-#EXTINF:-1 tvg-id="EskaTV.pl@SD" group-title="Europe",Eska TV (1080p)
-http://46.149.222.219:18002/eskatvhd
-#EXTINF:-1 tvg-id="EskaTVExtra.pl@SD" group-title="Europe",Eska TV Extra (1080p)
-http://46.149.222.219:18002/eskatvextrahd
-#EXTINF:-1 tvg-id="Polsat.pl@SD" group-title="Europe",Polsat (1080p)
-http://46.149.222.219:18002/polsathd
-#EXTINF:-1 tvg-id="TV4.pl@SD" group-title="Europe",TV4 (1080p)
-http://46.149.222.219:18002/tv4hd
 #EXTINF:-1 tvg-id="PanerexTV.pl@HD" group-title="Europe",PanerexTV (720p)
 https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="BelsatTV.pl@SD" group-title="Europe",Belsat TV
@@ -6135,6 +6111,28 @@ http://edge01.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8
 http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Poland" group-title="Europe",FILMBOX+ Hits
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8
+#EXTINF:-1 tvg-id="TVP2.pl@SD" group-title="Europe",TVP2
+https://tvpi.bartek.lol/tvp2.m3u8
+#EXTINF:-1 tvg-id="TVPDokument.pl@SD" group-title="Europe",TVP Dokument
+https://tvpi.bartek.lol/tvpdokument.m3u8
+#EXTINF:-1 tvg-id="TVP1.pl@SD" group-title="Europe",TVP1 (1080p)
+https://tvpi.bartek.lol/tvp1.m3u8
+#EXTINF:-1 tvg-id="TVPInfo.pl@SD" group-title="Europe",TVP Info (1080p)
+https://tvpi.bartek.lol/tvpinfo.m3u8
+#EXTINF:-1 tvg-id="TVPSport.pl@SD" group-title="Europe",TVP Sport (1080p)
+https://tvpi.bartek.lol/tvpsport.m3u8
+#EXTINF:-1 tvg-id="TVPNauka.pl@SD" group-title="Europe",TVP Nauka (1080p)
+https://tvpi.bartek.lol/tvpnauka.m3u8
+#EXTINF:-1 tvg-id="TVPRozrywka.pl@SD" group-title="Europe",TVP Rozrywka (1080p)
+https://tvpi.bartek.lol/tvprozrywka.m3u8
+#EXTINF:-1 tvg-id="TVPHistoria.pl@SD" group-title="Europe",TVP Historia (1080p)
+https://tvpi.bartek.lol/tvphistoria.m3u8
+#EXTINF:-1 tvg-id="EskaRockTV.pl@SD" group-title="Europe",Eska Rock TV (720p)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8
+#EXTINF:-1 tvg-id="EskaTV.pl@SD" group-title="Europe",Eska TV (720p)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv/index.m3u8
+#EXTINF:-1 tvg-id="EskaTVExtra.pl@SD" group-title="Europe",Eska TV Extra (1080p)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8
 #EXTINF:-1 tvg-id="ADBTV.pt@SD" group-title="Europe",ADB TV (1080p)
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTV.pt@SD" group-title="Europe",ARTV Canal Parlamento (720p) [Not 24/7]
@@ -6796,6 +6794,8 @@ https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
 http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
 #EXTINF:-1 tvg-id="ProCinema.ro@SD" group-title="Europe",Pro Cinema (576i)
 http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
+#EXTINF:-1 tvg-id="DuckTV.ro@SD" group-title="Europe",Duck TV
+http://91.235.165.117:8002/play/a014/index.m3u8
 #EXTINF:-1 tvg-id="24.sk@SD" group-title="Europe",:24 (1080p)
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Sport.sk@SD" group-title="Europe",:Šport (1080p)
