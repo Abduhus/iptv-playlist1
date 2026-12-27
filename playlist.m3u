@@ -160,6 +160,10 @@ https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlis
 https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 #EXTINF:-1 tvg-id="ZeeAflam.ae@SD" group-title="Middle East",Zee Aflam (576p)
 http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
+#EXTINF:-1 tvg-id="ZeeAlwan.ae@SD" group-title="Middle East",Zee Alwan (720p)
+http://edge02.cdn.omxx.net/live/ar/ae/xx/zee_alwan/index.m3u8
+#EXTINF:-1 tvg-id="ZeeAlwan.ae@Egypt" group-title="Middle East",Zee Alwan Egypt (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8
 #EXTINF:-1 tvg-id="316Channel.sa@SD" group-title="Middle East",3.16 Channel (1080p)
 https://316hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AbdulmajeedAbdullah.sa@SD" group-title="Middle East",Abdulmajeed Abdullah (1080p)
@@ -718,9 +722,9 @@ https://ghaasiflu.online/Dijlah/index.m3u8
 https://avr.host247.net/live/emantv/playlist.m3u8
 #EXTINF:-1 tvg-id="FarmodaTV.iq@HD" group-title="Middle East",FarmodaTV (1080p)
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Middle East",Imam Hussein TV 1 (1080p)
+#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir@HD" group-title="Middle East",IMAMHUSSEINTV1 (1080p)
 http://fa.imamhossaintv.com/live/ih1.m3u8
-#EXTINF:-1 tvg-id="" group-title="Middle East",Imam Hussein TV 1 (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir@HD" group-title="Middle East",IMAMHUSSEINTV1 (1080p) [Not 24/7]
 https://live.imamhossaintv.com/live/ih1.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV2.iq@SD" group-title="Middle East",Imam Hussein TV 2 (1080p)
 http://ar.imamhossaintv.com/live/ih2.m3u8
@@ -1355,6 +1359,10 @@ https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
 http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
 #EXTINF:-1 tvg-id="TunisnaTV.tn@SD" group-title="North Africa",Tunisna TV (576p)
 http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
+#EXTINF:-1 tvg-id="NessmaElJadida.tn@SD" group-title="North Africa",Nessma El Jadida (720p)
+http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
+#EXTINF:-1 tvg-id="AlInsenTV.tn@SD" group-title="North Africa",Al Insen TV (576p)
+http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8
 #EXTINF:-1 tvg-id="4KidsTV.dz@SD" group-title="North Africa",4Kids TV (1080p)
 http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
 #EXTINF:-1 tvg-id="AL24News.dz@SD" group-title="North Africa",AL24 News
@@ -1826,6 +1834,10 @@ https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ZarokTV.tr@SD" group-title="Turkey",Zarok TV (720p)
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-id="RadyoGunes.tr@SD" group-title="Turkey",Radyo Gunes (360p)
+https://hls.radyogunes.com/live-video/visual.m3u8
+#EXTINF:-1 tvg-id="KozaTV.tr@SD" group-title="Turkey",Koza TV
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 #EXTINF:-1 tvg-id="AntenneKaernten.at@SD" group-title="Europe",Antenne Kaernten (720p)
 https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AntenneSteiermark.at@SD" group-title="Europe",Antenne Steiermark (720p)
@@ -3216,10 +3228,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playl
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8
-#EXTINF:-1 tvg-id="TraceChristmas.fr@SD" group-title="Europe",Trace Christmas
-#EXTVLCOPT:http-referrer=https://trace.plus
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8
 #EXTINF:-1 tvg-id="TraceLatina.fr@SD" group-title="Europe",Trace Latina (576p)
 https://mumbai-edge.smartplaytv.in/TraceLatina/index.m3u8
 #EXTINF:-1 tvg-id="TraceSportStars.fr@HD" group-title="Europe",Trace Sport Stars (576p)
@@ -3903,6 +3911,52 @@ http://5.180.164.197:8080/ZDFNEO/index.m3u8
 https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8
 #EXTINF:-1 tvg-id="ZweiMusicTelevision.de@SD" group-title="Europe",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
+#EXTINF:-1 tvg-id="MDRFernsehen.de@Thuringen" group-title="Europe",MDR Fernsehen Thuringen (360p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://mdr-live.ard-mcdn.de/mdr/th/hls/de/master360p1200.m3u8
+#EXTINF:-1 tvg-id="One.de@HD" group-title="Europe",One HD (360p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=mcdn-one.ard.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
+#EXTINF:-1 tvg-id="MDRFernsehen.de@SachsenAnhalt" group-title="Europe",MDR Fernsehen Sachsen Anhalt (360p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://mdr-live.ard-mcdn.de/mdr/sa/hls/de/master360p1200.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehen.de@Hamburg" group-title="Europe",NDR Fernsehen (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=mcdn.ndr.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Androld 17; SM- S936B Bulld/CP2A .260605.016: wy) AppleWebKit/537.36 (KHTML, lke Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master_540m3u8
+#EXTINF:-1 tvg-id="SRFernsehen.de@HD" group-title="Europe",SR Fernsehen HD (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=sr-live.ard-mcdn.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17; SM-S936B Build/CP2A .260605.016; wy) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de@HD" group-title="Europe",ARD-alpha HD (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=mcdr.br.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17:; SM-S936B Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML,like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
+#EXTINF:-1 tvg-id="KiKA.de@HD" group-title="Europe",KiKA HD (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=kika-live.ard-mcdn.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17; SM-S936B Build/CP2A.260605.016; ww) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
+#EXTINF:-1 tvg-id="hrfernsehen.de@HD" group-title="Europe",hr-fernsehen HD (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=hr-live.ard-mcdn.de
+#EXTVLCOPT:http-user-agent=Mozlla/5.0 (Linux, Android 17; SM-S9368 Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML, lke Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8
+#EXTINF:-1 tvg-id="rbbFernsehen.de@Brandenburg" group-title="Europe",rbb Fernsehen Brandenburg (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=rbb-live.ard-mcdn.de
+#EXTVLCOPT:http-user-agent=Mozlla/5.0 (Linux; Android 17; SM-S936B Build/CP2A .260605.016; wy) AppleWebkit/537.36 (KHTML,like Gecko) D master540p1600.m3ug Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+https://rbb-live.ard-mcdn.de/rbb/berlin/hls/de/master540p1600.m3u8
+#EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de@HD" group-title="Europe",SWR Fernsehen Rheinland-Pfalz HD (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=mcdn.swr.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux, Android 17; SM-S936B Build/CP2A.260605.016; wy) AppleWebkit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8
+#EXTINF:-1 tvg-id="DasErste.de@HD" group-title="Europe",Das Erste HD (576p)
+https://s5.hopslan.com/ARD0/index.m3u8
+#EXTINF:-1 tvg-id="Parlamentsfernsehen1.de@SD" group-title="Europe",Parlamentsfernsehen 1 (1080p) [Not 24/7]
+#EXTVLCOPT:http-referrer=bttv-live-z.r53.cdn.tv1.eu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1-abr/live_or/13014bundestag-hk1/live_or_8000/chunks_dvr.m3u8
 #EXTINF:-1 tvg-id="4E.gr@SD" group-title="Europe",4E (1080p)
 http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="4E.gr@SD" group-title="Europe",4E (1080p)
@@ -4949,7 +5003,7 @@ https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b090371
 https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTaorminaSicilia.it@SD" group-title="Europe",Radio Taormina Sicilia (720p) [Not 24/7]
 https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="" group-title="Europe",Radio Ticino Channel (1080p)
+#EXTINF:-1 tvg-id="RadioTicinoChannel.ch@SD" group-title="Europe",Radio Ticino Channel (1080p)
 https://radioticino.com/tv.m3u8
 #EXTINF:-1 tvg-id="RadioTVSerieA.it@SD" group-title="Europe",Radio TV Serie A
 https://tinyurl.com/RadioTVSerieA
@@ -5535,12 +5589,6 @@ https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1 tvg-id="DocuBox.nl@Russia" group-title="Europe",DocuBox Russia
 http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
-#EXTINF:-1 tvg-id="DTVDenBosch.nl@SD" group-title="Europe",DTV Den Bosch (1080p)
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live
-#EXTINF:-1 tvg-id="DTVMaashorst.nl@SD" group-title="Europe",DTV Maashorst (1080p)
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live
-#EXTINF:-1 tvg-id="DTVOssBernheze.nl@SD" group-title="Europe",DTV Oss & Bernheze (1080p)
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-id="FashionBox.nl@SD" group-title="Europe",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FastFunBox.nl@SD" group-title="Europe",Fast&FunBox
@@ -5674,8 +5722,6 @@ https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&prot
 http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
 #EXTINF:-1 tvg-id="Nickelodeon.nl@HD" group-title="Europe",Nickelodeon HD (1080i)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
-#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl@SD" group-title="Europe",Nicktoons Scandinavia (576p)
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 #EXTINF:-1 tvg-id="NOOSTV.nl@SD" group-title="Europe",NOOS TV (720p)
 https://ms2.mx-cd.net/tv/276-2860564/Omroep_NOOS.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NPO1.nl@HD" group-title="Europe",NPO 1 HD (720p) [Geo-blocked]
@@ -5981,10 +6027,6 @@ http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv/index.m3u8
 http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8
 #EXTINF:-1 tvg-id="Euronews.pl@FAST" group-title="Europe",Euronews (720p)
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport1Polska.pl@SD" group-title="Europe",Eurosport 1 Polska (1080p)
-http://57.128.210.196:8080/264/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport2Polska.pl@SD" group-title="Europe",Eurosport 2 Polska (1080p)
-http://57.128.210.196:8080/263/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusAction.pl@HD" group-title="Europe",FILMBOX+ Action (720p)
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Poland" group-title="Europe",FILMBOX+ Comedy (576p)
@@ -6049,10 +6091,6 @@ http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
 http://edge02.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8
 #EXTINF:-1 tvg-id="Polsat.pl@SD" group-title="Europe",Polsat (1080p) [Geo-blocked]
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd
-#EXTINF:-1 tvg-id="PolsatFilm.pl@HD" group-title="Europe",Polsat Film HD
-http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10208.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=
-#EXTINF:-1 tvg-id="PolsatGames.pl@HD" group-title="Europe",Polsat Games HD (1080p)
-http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10209.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=
 #EXTINF:-1 tvg-id="PolsatGames.pl@HD" group-title="Europe",Polsat Games HD (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697
 #EXTINF:-1 tvg-id="PolsatJimJam.pl@SD" group-title="Europe",Polsat JimJam (576p)
@@ -6205,6 +6243,10 @@ http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_junior/index.m3u8
 http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_xd/index.m3u8
 #EXTINF:-1 tvg-id="PolsatJimJam.pl@SD" group-title="Europe",Polsat JimJam (576p)
 http://edge02.cdn.omxx.net/live/pl/pl/unit/polsat_jim_jam/index.m3u8
+#EXTINF:-1 tvg-id="ComedyCentral.pl@SD" group-title="Europe",Comedy Central (720p)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/comedy_central_fhd/index.m3u8
+#EXTINF:-1 tvg-id="MTV.pl@SD" group-title="Europe",MTV (1080p)
+http://edge02.cdn.omxx.net/live/pl/pl/mtv/mtv_polska_hd/index.m3u8
 #EXTINF:-1 tvg-id="ADBTV.pt@SD" group-title="Europe",ADB TV (1080p)
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTV.pt@SD" group-title="Europe",ARTV Canal Parlamento (720p) [Not 24/7]
@@ -6634,8 +6676,6 @@ https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 #EXTINF:-1 tvg-id="NCN.ro@SD" group-title="Europe",NCN (576p)
 https://hls01ns.antenaplay.ro/hls/ncn-sd/index.m3u8
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro@SD" group-title="Europe",NHL AntenaPlay (576p) [Not 24/7]
-https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
-#EXTINF:-1 tvg-id="NHLAntenaPlay.ro@SD" group-title="Europe",NHL AntenaPlay (576p) [Not 24/7]
 https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 #EXTINF:-1 tvg-id="NickJr.ro@SD" group-title="Europe",Nick Jr. (576i)
 http://91.235.165.117:8001/play/a038/index.m3u8
@@ -6862,6 +6902,20 @@ https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/tivi10/usergenrxs4f
 http://91.235.165.117:8001/play/a08h/index.m3u8
 #EXTINF:-1 tvg-id="ZeceTV.ro@SD" group-title="Europe",Zece TV
 https://zecetv.ilink.ro:8088/hls/live.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.ro@SD" group-title="Europe",Discovery Channel (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
+#EXTINF:-1 tvg-id="BalcanMusicTV.ro@HD" group-title="Europe",Balcan Music TV (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/balkmus/usergenko4x0g.m3u8
+#EXTINF:-1 tvg-id="ViasatNature.ro@SD" group-title="Europe",Viasat Nature (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8
+#EXTINF:-1 tvg-id="ViasatHistory.ro@SD" group-title="Europe",Viasat History (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8
+#EXTINF:-1 tvg-id="ViasatExplore.ro@SD" group-title="Europe",Viasat Explore (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8
+#EXTINF:-1 tvg-id="Diva.ro@SD" group-title="Europe",Diva SD (576i)
+https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
+#EXTINF:-1 tvg-id="ChristmasMagic.ro@SD" group-title="Europe",Christmas Magic (720p)
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8
 #EXTINF:-1 tvg-id="24.sk@SD" group-title="Europe",:24 (1080p)
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Sport.sk@SD" group-title="Europe",:Šport (1080p)
@@ -7808,3 +7862,7 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
 #EXTINF:-1 tvg-id="VSportVinter.se@SD" group-title="Europe",V Sport Vinter (1080p)
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
+#EXTINF:-1 tvg-id="VSportFootball.se@SD" group-title="Europe",V Sport Football (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
+#EXTINF:-1 tvg-id="VSportExtra.se@SD" group-title="Europe",V Sport Extra (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
