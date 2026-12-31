@@ -744,6 +744,16 @@ https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
 https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8
 #EXTINF:-1 tvg-id="VoiceofLebanon.lb@SD" group-title="Middle East",Voice of Lebanon (1080p)
 https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="LanaTV.lb@SD" group-title="Middle East",Lana TV (1080p)
+https://cdn.bestream.io/ltv1/ltv1.m3u8
+#EXTINF:-1 tvg-id="NBN.lb@SD" group-title="Middle East",NBN (480p)
+https://93-115-18-51.nip.io/playback/live.m3u8
+#EXTINF:-1 tvg-id="MTVLebanon.lb@SD" group-title="Middle East",MTV Lebanon (1080p)
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/mtv/playlist.m3u8
+#EXTINF:-1 tvg-id="mfm.lb@HD" group-title="Middle East",mfm (1080p)
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/mfm/playlist.m3u8
+#EXTINF:-1 tvg-id="OneTV.lb@SD" group-title="Middle East",One TV (1080p)
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSouriyaTV.sy@HD" group-title="Middle East",Al-Souriya TV (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
 #EXTINF:-1 tvg-id="AlalamNewsChannelSyria.sy@SD" group-title="Middle East",Alalam News Channel Syria (1080p)
@@ -2270,6 +2280,16 @@ https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
 http://88.212.15.50/live/warner_tv/index.m3u8
 #EXTINF:-1 tvg-id="CurrentTimeTV.cz@SD" group-title="Europe",Настоящее Время (1080p)
 https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
+#EXTINF:-1 tvg-id="CanalPlusCesko.cz@SD" group-title="Europe",Canal+ Cesko
+http://176.65.153.99:3001/play/a01p/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusClassics.cz@SD" group-title="Europe",Canal+ Classics
+http://176.65.153.99:3002/play/a01u/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusDramaCzechia.cz@SD" group-title="Europe",Canal+ Drama Czechia
+http://176.65.153.99:3002/play/a00v/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport1.cz@SD" group-title="Europe",Canal+ Sport 1
+http://176.65.153.99:3001/play/a015/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusSport2.cz@HD" group-title="Europe",Canal+ Sport 2
+http://176.65.153.99:3002/play/a01q/index.m3u8
 #EXTINF:-1 tvg-id="TVStorbyen.dk@SD" group-title="Europe",BL-TV/TV Storbyen (720p) [Not 24/7]
 https://5eeb3940cfaa0.streamlock.net/webtv_live/_definst_/mp4:kanalnordvest/playlist.m3u8
 #EXTINF:-1 tvg-id="DR1.dk@SD" group-title="Europe",DR1 (1080p) [Geo-blocked]
@@ -2959,6 +2979,8 @@ https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-w9/cmaf_q2hyb21h/hls-shor
 https://live.azenagroup.com/zenith/index.ll.m3u8
 #EXTINF:-1 tvg-id="zenith.fr@HD" group-title="Europe",zenith (1080p)
 https://live.azenagroup.com/zenith/index.m3u8
+#EXTINF:-1 tvg-id="ZikaTV.fr@HD" group-title="Europe",ZikaTV (720p)
+https://tv.zikamansle.fr/flux-direct/live.m3u8
 #EXTINF:-1 tvg-id="3sat.de@SD" group-title="Europe",3sat
 https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="3sat.de@SD" group-title="Europe",3sat (720p) [Geo-blocked]
@@ -3562,6 +3584,12 @@ https://s5.hopslan.com/ARD0/index.m3u8
 #EXTVLCOPT:http-referrer=bttv-live-z.r53.cdn.tv1.eu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1-abr/live_or/13014bundestag-hk1/live_or_8000/chunks_dvr.m3u8
+#EXTINF:-1 tvg-id="KTVEnglish.de@SD" group-title="Europe",K-TV English (1080p)
+https://hlspackager.akamaized.net/live/DB/0512_KTV_HB13_05/HLS/0512_KTV_HB13_05.m3u8
+#EXTINF:-1 tvg-id="KTV.de@SD" group-title="Europe",K-TV (1080p)
+https://a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/playlist.m3u8
+#EXTINF:-1 tvg-id="automotorundsportchannel.de@HD" group-title="Europe",auto motor und sport channel HD
+http://176.65.153.99:3001/play/a005/index.m3u8
 #EXTINF:-1 tvg-id="4E.gr@SD" group-title="Europe",4E (1080p)
 http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="4E.gr@SD" group-title="Europe",4E (1080p)
@@ -3826,8 +3854,6 @@ https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/userg
 #EXTVLCOPT:http-referrer=https://cool-tv.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://atlantida1.aquax1.cfd/cofyfilm/usergendxn8lzrnd.m3u8
-#EXTINF:-1 tvg-id="FilmMania.hu@Romania" group-title="Europe",Film Mania Romania (480p)
-https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 tvg-id="FilmPlus.hu@SD" group-title="Europe",Film+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
@@ -3928,8 +3954,6 @@ http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
 http://88.212.7.14/live/mozi/index.m3u8
 #EXTINF:-1 tvg-id="MakoiVarosiTelevizio.hu@SD" group-title="Europe",Makói Városi (576p)
 http://makomedia.mikrohalo.hu/hls/makotv.m3u8
-#EXTINF:-1 tvg-id="Match4.hu@SD" group-title="Europe",Match4 (1080p)
-http://141.94.193.53/Match4_HD/index.m3u8
 #EXTINF:-1 tvg-id="MAX4.hu@SD" group-title="Europe",MAX4 (1080p)
 http://141.94.193.53/MAX4_HD/index.m3u8
 #EXTINF:-1 tvg-id="MezokovesdiTelevizio.hu@SD" group-title="Europe",Mezőkövesdi Televízió (360p)
@@ -4131,6 +4155,8 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8
 http://88.212.7.14/live/zenebutik/index.m3u8
 #EXTINF:-1 tvg-id="ZugloTV.hu@SD" group-title="Europe",Zuglo TV (360p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="FilmCafe.hu@Romania" group-title="Europe",Film Cafe Romania (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444127
 #EXTINF:-1 tvg-id="Cula4.ie@SD" group-title="Europe",Cula4 (576p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://www.cula4.com
 #EXTVLCOPT:http-user-agent=Win64
@@ -4177,6 +4203,14 @@ https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8
 #EXTINF:-1 tvg-id="PremierSports1.ie@SD" group-title="Europe",Premier Sports 1 (1080p)
 http://94.130.33.171:8089/160/index.m3u8
+#EXTINF:-1 tvg-id="Cula4.ie@SD" group-title="Europe",Cula4 (576p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=https://fastly.live.brightcove.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://fastly.live.brightcove.com/6383455473112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODM0NTU0NzMxMTIifQ.RnaZ5MyA2hvk2H2SymuoENnNmATr6BXOmeDC583BRPo/chunklist-dvr_hls540p.m3u8
+#EXTINF:-1 tvg-id="TG4.ie@HD" group-title="Europe",TG4 HD (720p) [Geo-blocked]
+#EXTVLCOPT:http-referrer=fastly.live.brightcove.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://fastly.live.brightcove.com/6383454185112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODM0NTQxODUxMTIifQ.ew7cLos627bxwnnm45ZoK0PsMsrjzqNbHNbqGJwYM9g/chunklist-dvr_hls720p.m3u8
 #EXTINF:-1 tvg-id="7Gold.it@SD" group-title="Europe",7 Gold (1080p)
 https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
 #EXTINF:-1 tvg-id="7RadioVisione.it@HD" group-title="Europe",7 RadioVisione (720p)
@@ -4962,6 +4996,8 @@ http://livestreaming.videolina.it/live/Videolina/playlist.m3u8
 http://wms.shared.streamshow.it:1935/visualradio/visualradio/live.m3u8
 #EXTINF:-1 tvg-id="WeddingTV.it@SD" group-title="Europe",Wedding TV
 https://stream.cp.ets-sistemi.it:1936/profservtv/profservtv/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai1.it@HD" group-title="Europe",Rai 1 HD (1080p) [Geo-blocked]
+http://stream.smashmalta.com:25461/smash/public/50
 #EXTINF:-1 tvg-id="" group-title="Europe",Latvijas Radio 3 Klasika (240p)
 https://5a44e5b800a41.streamlock.net/liveVLR3/mp4:Klasika/playlist.m3u8
 #EXTINF:-1 tvg-id="LTV1.lv@SD" group-title="Europe",LTV1 (1080p)
@@ -5054,8 +5090,20 @@ https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
 https://med-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-medtv-1-restreaming/bitok/eyJzdGlkIjoiMGUzYjU2OWQtYTY3NC00ZDQxLThmZmMtNjA2NWU5YzMwNTViIiwibWt0IjoiaXQiLCJjaCI6IjUiLCJwdGYiOjV9/hls/main.m3u8
 #EXTINF:-1 tvg-id="One.mt@SD" group-title="Europe",One (720p)
 https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
-#EXTINF:-1 tvg-id="SmashTV.mt@SD" group-title="Europe",Smash TV (720p)
-https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8
+#EXTINF:-1 tvg-id="SmashTV.mt@SD" group-title="Europe",Smash TV (1080p) [Geo-blocked]
+http://stream.smashmalta.com:25461/smash/public/1
+#EXTINF:-1 tvg-id="TVM.mt@SD" group-title="Europe",TVM (720p) [Geo-blocked]
+http://stream.smashmalta.com:25461/smash/public/19
+#EXTINF:-1 tvg-id="TVMnewsPlus.mt@SD" group-title="Europe",TVMnews+ (720p) [Geo-blocked]
+http://stream.smashmalta.com:25461/smash/public/20
+#EXTINF:-1 tvg-id="TVMsportPlus.mt@SD" group-title="Europe",TVMsport+ (720p) [Geo-blocked]
+http://stream.smashmalta.com:25461/smash/public/29
+#EXTINF:-1 tvg-id="TVM.mt@SD" group-title="Europe",TVM (720p)
+https://dist11.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/2/0/index.m3u8
+#EXTINF:-1 tvg-id="TVMnewsPlus.mt@SD" group-title="Europe",TVMnews+ (720p)
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/3/0/index.m3u8
+#EXTINF:-1 tvg-id="TVMsportPlus.mt@SD" group-title="Europe",TVMsport+ (720p)
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8
 #EXTINF:-1 tvg-id="1AlmereTV.nl@SD" group-title="Europe",1Almere TV (720p)
 https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8
 #EXTINF:-1 tvg-id="1TwenteTV.nl@SD" group-title="Europe",1Twente TV (1080p)
@@ -5470,6 +5518,10 @@ https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 #EXTINF:-1 tvg-id="SleutelstadTV.nl@SD" group-title="Europe",Sleutelstad TV (720p)
 #EXTVLCOPT:http-referrer=https://sleutelstad.nl
 https://tv.sleutelstad.nl/hls/stream.m3u8
+#EXTINF:-1 tvg-id="DocuBox.nl@Romania" group-title="Europe",DocuBox Romania (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183
+#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Czechia" group-title="Europe",Canal+ Action Europe Czechia
+http://176.65.153.99:3001/play/a017/index.m3u8
 #EXTINF:-1 tvg-id="4FunKids.pl@SD" group-title="Europe",4 Fun Kids (576i)
 https://stream.4fun.tv:8889/hls/4fk.m3u8
 #EXTINF:-1 tvg-id="4FunKids.pl@SD" group-title="Europe",4 Fun Kids
@@ -5699,6 +5751,8 @@ https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8
 https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Europe",wedotv Auta (480p)
 https://amg00735-amg00735c57-rakuten-de-10677.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00735-videosolutionsagfast-wedotvauta-rakutende/cb553d1e726c678e9cd43d67d3ef42a0df2416fc087a8d6933fb4b926bc10f41f4e2a581b212bb785d9914ce1c553f080132c0099c3a0bc6da73b6512d6c6021c9c3ed64d89d1b17b2c8797368e62c4119e10f11d93b53309dbb1858dd68ec2b005ebb0d6f577fdcec0fac6b5ac58402967a7c82fc8e68312f5e56cd543fa29a7c9b1f0f5d65e94693d1605aa34f1abbd31c9df63d81b2a13ebedf52bbc33eabe7b5c98c50d7acad5b3ef4ac466f6f236f8a816ed1b835750fce1b5bcd2552213354fcac85f74f76ee2d250ca9b29fe635ad50a6fd540358406cb1d865a44989e5902bf9691a80e7d6fa575336b4c1145626b2f6a19dc1d352d742d6adf3d47f7098b94136178925f92c2f2a9ff4cf54d5954ed69b2c87bd651863808353c1cce6daa1e0c40abb20c9ccfbd76c16172d5442a054b09f6bd4319229fc975d712e202ecabb5bc094d65734102dd7d6249b797c8cd5808dd01935b0163c5fe665cb52062ced3a686eea24fdda11638b2f06807751d65737894ef9f81cfda8d5e00c58e48e91a29ebd7f4ba5b486210eed8f29b009af85251fe39768f8/106/426x240_611520/index.m3u8
+#EXTINF:-1 tvg-id="ViasatTrueCrime.pl@Czechia" group-title="Europe",Viasat True Crime Czechia
+http://176.65.153.99:3001/play/a00j/index.m3u8
 #EXTINF:-1 tvg-id="ADBTV.pt@SD" group-title="Europe",ADB TV (1080p)
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTV.pt@SD" group-title="Europe",ARTV Canal Parlamento (720p) [Not 24/7]
@@ -5813,7 +5867,7 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
 #EXTINF:-1 tvg-id="WayTV.pt@SD" group-title="Europe",Way TV (1080p)
 https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
-#EXTINF:-1 tvg-id="A7TV.ro@SD" group-title="Europe",A7TV (1080p)
+#EXTINF:-1 tvg-id="SapteTV.ro@SD" group-title="Europe",Sapte TV (1080p)
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1 tvg-id="Acasa.ro@SD" group-title="Europe",Acasa (576p)
 http://91.235.165.117:8002/play/a024/index.m3u8
@@ -6320,6 +6374,72 @@ https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/porkynema/usergenrnd0e
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/comedi/usergenrx7zo1kr.m3u8
 #EXTINF:-1 tvg-id="MarosvasarhelyiRadioRomania.ro@SD" group-title="Europe",Marosvasarhelyi Radio Romania (576p)
 https://stream3.srr.ro/live/radio-muresm/playlist.m3u8
+#EXTINF:-1 tvg-id="CineMaraton.ro@SD" group-title="Europe",CineMaraton
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444187
+#EXTINF:-1 tvg-id="PrimaTV.ro@HD" group-title="Europe",Prima TV HD
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444016
+#EXTINF:-1 tvg-id="PrimaComedy.ro@SD" group-title="Europe",Prima Comedy
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444022
+#EXTINF:-1 tvg-id="PrimaSport5.ro@HD" group-title="Europe",Prima Sport 5 HD (1080p)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111
+#EXTINF:-1 tvg-id="DigiSport2.ro@HD" group-title="Europe",Digi Sport 2 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444080
+#EXTINF:-1 tvg-id="DigiSport3.ro@HD" group-title="Europe",Digi Sport 3 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444082
+#EXTINF:-1 tvg-id="DigiSport4.ro@SD" group-title="Europe",Digi Sport 4 (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444088
+#EXTINF:-1 tvg-id="DigiSport1.ro@HD" group-title="Europe",Digi Sport 1 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444075
+#EXTINF:-1 tvg-id="SkyShowtime2.ro@HD" group-title="Europe",SkyShowtime 2 (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444132
+#EXTINF:-1 tvg-id="SkyShowtime1.ro@HD" group-title="Europe",SkyShowtime 1 (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444131
+#EXTINF:-1 tvg-id="HBO.ro@HD" group-title="Europe",HBO HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
+#EXTINF:-1 tvg-id="HBO2.ro@HD" group-title="Europe",HBO 2 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135
+#EXTINF:-1 tvg-id="HBO3.ro@HD" group-title="Europe",HBO 3 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444137
+#EXTINF:-1 tvg-id="KanalD.ro@HD" group-title="Europe",Kanal D HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444006
+#EXTINF:-1 tvg-id="KanalD2.ro@HD" group-title="Europe",Kanal D2 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444011
+#EXTINF:-1 tvg-id="Diva.ro@HD" group-title="Europe",Diva (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037
+#EXTINF:-1 tvg-id="Digi24.ro@HD" group-title="Europe",Digi 24 HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444046
+#EXTINF:-1 tvg-id="FilmNow.ro@HD" group-title="Europe",Film Now HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125
+#EXTINF:-1 tvg-id="DiscoveryChannel.ro@HD" group-title="Europe",Discovery Channel HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150
+#EXTINF:-1 tvg-id="E.ro@HD" group-title="Europe",E! HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444157
+#EXTINF:-1 tvg-id="NationalGeographic.ro@HD" group-title="Europe",National Geographic HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159
+#EXTINF:-1 tvg-id="ViasatHistory.ro@HD" group-title="Europe",Viasat History HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444164
+#EXTINF:-1 tvg-id="ViasatNature.ro@HD" group-title="Europe",Viasat Nature HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444165
+#EXTINF:-1 tvg-id="ViasatExplore.ro@HD" group-title="Europe",Viasat Explore HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444166
+#EXTINF:-1 tvg-id="History.ro@HD" group-title="Europe",History HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444167
+#EXTINF:-1 tvg-id="TVPaprika.ro@SD" group-title="Europe",TV Paprika (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444172
+#EXTINF:-1 tvg-id="DigiAnimalWorld.ro@HD" group-title="Europe",Digi Animal World HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444178
+#EXTINF:-1 tvg-id="DigiWorld.ro@HD" group-title="Europe",Digi World HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444179
+#EXTINF:-1 tvg-id="DigiLife.ro@HD" group-title="Europe",Digi Life HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444180
+#EXTINF:-1 tvg-id="MariaTV.ro@SD" group-title="Europe",Maria TV (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444196
+#EXTINF:-1 tvg-id="MagicTV.ro@HD" group-title="Europe",Magic TV HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200
+#EXTINF:-1 tvg-id="JimJam.ro@SD" group-title="Europe",JimJam (576i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222
+#EXTINF:-1 tvg-id="LooLooKidsTV.ro@SD" group-title="Europe",LooLoo Kids TV
+http://91.235.165.117:8001/play/a08v/index.m3u8
 #EXTINF:-1 tvg-id="24.sk@SD" group-title="Europe",:24 (1080p)
 http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Sport.sk@SD" group-title="Europe",:Šport (1080p)
@@ -7138,6 +7258,12 @@ https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
 https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
 #EXTINF:-1 tvg-id="XPTVUS.es@SD" group-title="Europe",XPTV US (720p)
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
+#EXTINF:-1 tvg-id="Atrescine.es@SD" group-title="Europe",Atrescine (1080p)
+http://45.130.161.15:8000/play/a00u/index.m3u8
+#EXTINF:-1 tvg-id="Antena3Internacional.es@SD" group-title="Europe",Antena 3 Internacional (1080p)
+http://45.130.161.15:8000/play/a00c/index.m3u8
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es@SD" group-title="Europe",Atreseries Internacional (1080p)
+http://45.130.161.15:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="AryenTV.se@SD" group-title="Europe",Aryen TV (1080p) [Not 24/7]
 https://aryen.tv/live/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ATGLive.se@SD" group-title="Europe",ATG Live (720p)
